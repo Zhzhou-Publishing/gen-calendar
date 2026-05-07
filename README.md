@@ -17,7 +17,9 @@
 
 在使用之前，请确保你的环境中已安装以下库：
 
-pip install pillow chinese-calendar borax
+```bash
+pip install -r requirements.txt
+```
 
 此外，程序默认使用 simhei.ttf（黑体）字体。如果你的系统中没有该字体，请在代码中修改 FONT_PATH 指向你电脑中存在的中文字体文件。
 
